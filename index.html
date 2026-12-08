@@ -235,7 +235,7 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
       </div>
       <div class="cards">
         <a class="pcard" href="#ramp"><span class="tag">Risk &amp; margin platform</span><h3>Nexus RAMP</h3><p>One live view of positions, margin and P&amp;L across every broker.</p><span class="more">6 screens →</span></a>
-        <a class="pcard" href="#fix"><span class="tag">Listed spreads · FIX</span><h3>FIX Desk</h3><p>Algorithmic execution and monitoring for exchange-listed commodity spreads.</p><span class="more">3 screens →</span></a>
+        <a class="pcard" href="#fix"><span class="tag">Listed spreads · FIX</span><h3>FIX Desk</h3><p>Algorithmic execution and monitoring for exchange-listed commodity spreads.</p><span class="more">4 screens →</span></a>
         <a class="pcard" href="#mt5"><span class="tag">Two-account spreads · MT5</span><h3>MT5 Desk</h3><p>A click-to-trade ladder with an optional algorithm, for metals and energy spreads on MetaTrader 5.</p><span class="more">5 screens →</span></a>
         <a class="pcard" href="#spread"><span class="tag">Crypto spot &amp; perpetuals</span><h3>Spread Desk</h3><p>Spread ladders, charts and an Algo box for crypto spot and perpetual futures.</p><span class="more">6 screens →</span></a>
       </div>
@@ -453,7 +453,8 @@ const G = {
     ['ramp-closed',2000,486,'Closed trades','Closed trades matched first-in, first-out for futures and by ticket for MT5.'],
     ['ramp-funds',2000,625,'Funds','Deposits, withdrawals and charges, reconciled against each broker statement.']]},
   fix: { bar:'Nexus FIX Desk', note:'Simulated venue', shots:[
-    ['fix-desk',2000,1250,'Trading desk','Desk-wide positions, one window per contract with live prices, statistics and Algo switch, and the Analysis window below.'],
+    ['fix-desk',2000,868,'Trading desk','Desk-wide positions and margin, and one window per contract with live prices, statistics, the Algo switch and the open position.'],
+    ['fix-analysis',2000,514,'Analysis','Closed-trade performance per contract: win rate, net P&L after costs, how trades ended and costs against budget.'],
     ['fix-exchanges',2000,500,'Venues & contracts','Venue connections and each contract’s tick size, tick value and multiplier.'],
     ['fix-settings',2000,472,'Desk settings','Refresh rates, master switches, data guards and desk loss limits.']]},
   mt5: { bar:'Nexus MT5 Desk', note:'Simulated broker', shots:[
@@ -467,12 +468,12 @@ const G = {
     ['algo-monitor',2000,625,'Trading monitor','Every open position across the desk, tagged Algo or manual, with both legs, margin and P&L.'],
     ['algo-analysis',2000,1250,'Analysis','The trade journal behind the Analysis tab: each closed trade with its fills, costs and result.']]},
   spread: { bar:'Nexus Spread Desk', note:'Simulated exchange', shots:[
-    ['spread-desk',2000,1250,'Trading desk','Two spread ladders, a live chart and the Algo box on one screen.'],
-    ['spread-ladder',780,1896,'Spread ladder','Click-to-trade ladder with depth, both legs priced underneath and the open position.'],
-    ['spread-algo',668,1788,'Algo box','The Algo’s signal, the open position with its targets, statistics, margin, filters and a backtest.'],
-    ['spread-chart',1320,1040,'Charts','Z-score and spread candles with the mean, entry bands and volume profile.'],
-    ['spread-analysis',2000,1146,'Analysis','The trade journal: every closed trade, tagged Algo or manual, with fills, costs and P&L.'],
-    ['spread-positions',2000,210,'Positions','Open positions with both legs, tickets, margin and P&L, checked against the exchange.']]}
+    ['spread-desk',2000,1250,'Trading desk','Two spread ladders, the Algo box and live charts on one screen, on a $10m account.'],
+    ['spread-ladder',740,1896,'Spread ladder','Click-to-trade ladder with depth, both legs priced underneath and the open position.'],
+    ['spread-algo',740,1860,'Algo box','The Algo’s signal, the open position with its targets, statistics, margin, filters and a backtest.'],
+    ['spread-chart',960,1896,'Charts','Z-score and spread candles with the mean, entry bands and volume profile.'],
+    ['spread-analysis',2000,1145,'Analysis','The trade journal: every closed trade, tagged Algo or manual, with fills, costs and P&L.'],
+    ['spread-positions',2000,209,'Positions','Open positions with both legs, tickets, margin and P&L, checked against the exchange.']]}
 };
 const lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img'), lbCap=document.getElementById('lb-cap');
 function openLb(src,cap){lbImg.src=src;lbImg.alt=cap;lbCap.textContent=cap;try{lb.showModal()}catch(e){lb.setAttribute('open','')}}
