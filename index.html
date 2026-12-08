@@ -219,7 +219,7 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
     </div>
     <div class="composition" aria-label="Screens from Nexus RAMP, FIX Desk and MT5 Desk">
       <div class="frame c-main"><div class="frame-bar"><i></i><i></i><i></i><span>Nexus RAMP · Positions</span></div><img src="img/ramp-positions.webp" width="2000" height="1250" alt="Nexus RAMP positions screen"></div>
-      <div class="frame c-low"><div class="frame-bar"><i></i><i></i><i></i><span>Nexus FIX Desk · Trading desk</span></div><img src="img/fix-desk.webp" width="2000" height="694" alt="FIX Desk desk"></div>
+      <div class="frame c-low"><div class="frame-bar"><i></i><i></i><i></i><span>Nexus FIX Desk · Trading desk</span></div><img src="img/fix-hero.webp" width="2000" height="694" alt="FIX Desk desk"></div>
       <div class="frame c-side"><div class="frame-bar"><i></i><i></i><i></i><span>MT5 Desk · Ladder</span></div><img src="img/mt5-ladder.webp" width="788" height="1744" alt="MT5 Desk spread ladder"></div>
     </div>
   </div>
@@ -237,7 +237,7 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
         <a class="pcard" href="#ramp"><span class="tag">Risk &amp; margin platform</span><h3>Nexus RAMP</h3><p>One live view of positions, margin and P&amp;L across every broker.</p><span class="more">6 screens →</span></a>
         <a class="pcard" href="#fix"><span class="tag">Listed spreads · FIX</span><h3>FIX Desk</h3><p>Algorithmic execution and monitoring for exchange-listed commodity spreads.</p><span class="more">3 screens →</span></a>
         <a class="pcard" href="#mt5"><span class="tag">Two-account spreads · MT5</span><h3>MT5 Desk</h3><p>A click-to-trade ladder with an optional algorithm, for metals and energy spreads on MetaTrader 5.</p><span class="more">5 screens →</span></a>
-        <a class="pcard" href="#spread"><span class="tag">Crypto spot &amp; perpetuals</span><h3>Spread Desk</h3><p>Manual and automated trading of spot and perpetual futures on major crypto exchanges.</p><span class="more">2 screens →</span></a>
+        <a class="pcard" href="#spread"><span class="tag">Crypto spot &amp; perpetuals</span><h3>Spread Desk</h3><p>Spread ladders, charts and an Algo box for crypto spot and perpetual futures.</p><span class="more">6 screens →</span></a>
       </div>
     </div>
   </section>
@@ -272,6 +272,7 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
         <div class="mode"><span class="n">02 · SIGNALS</span><h3>Watch before trusting</h3><p>The algorithm runs on live prices and records every decision it would take, without sending a single order.</p></div>
         <div class="mode live"><span class="n">03 · LIVE</span><h3>Automated execution</h3><p>The algorithm places and closes orders itself, on its own account. It is armed per contract, confirmed every time, and off after every restart.</p></div>
       </div>
+      <div class="gallery" data-gallery="algo" style="margin-top:2.75rem"></div>
       <div class="grid4" style="margin-top:2.75rem">
         <div class="pr"><h3>Pre-trade filters</h3><p>Entry checks the desk can switch on. A check that cannot be measured blocks the order rather than letting it through.</p></div>
         <div class="pr"><h3>One switch to stop</h3><p>Close-now and kill-all flatten a position and stand the algorithm down, so it cannot re-enter a moment later.</p></div>
@@ -342,17 +343,17 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
     <div class="wrap">
       <div class="p-head">
         <div class="p-title">
-          <div class="row"><span class="venue">Crypto spot &amp; perpetuals</span><span class="status paper">Paper trading</span></div>
+          <div class="row"><span class="venue">Crypto spot &amp; perpetuals</span><span class="status live">Built</span></div>
           <h2>Spread Desk</h2>
         </div>
-        <p>A crypto trading desk for spot and perpetual futures on major coins. It streams live prices and shows account equity, margin and position sizing on one page. Several exchanges connect through one common interface, so adding a venue does not change the desk.</p>
+        <p>A spread trading terminal for crypto spot and perpetual futures. Each spread gets its own click-to-trade ladder, with live charts, an Algo box that can run the spread automatically, and a trading monitor with full performance analysis. Every trade is tagged as Algo or manual.</p>
       </div>
       <div class="gallery" data-gallery="spread"></div>
       <div class="feats">
-        <div class="feat"><b>Live data</b>WebSocket streaming with REST fallback</div>
-        <div class="feat"><b>Margin view</b>Equity, margin ratio and liquidation figures</div>
-        <div class="feat"><b>Multi-exchange</b>One interface for several crypto venues</div>
-        <div class="feat"><b>Paper mode</b>Test safely before real money</div>
+        <div class="feat"><b>Spread ladder</b>Click-to-trade on both legs at once, with depth</div>
+        <div class="feat"><b>Algo box</b>Signals, filters, margin and a backtest per spread</div>
+        <div class="feat"><b>Charts</b>Z-score and spread candles with volume profile</div>
+        <div class="feat"><b>Analysis</b>Win rate, costs and Algo against manual trading</div>
       </div>
     </div>
   </section>
@@ -413,9 +414,9 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
     <div class="wrap">
       <div>
         <p class="eyebrow" style="color:var(--hero-muted)">Contact</p>
-        <h2 style="margin-top:.6rem">Let's talk</h2>
-        <p>I'm sharing this with people whose views I value. If you work on trading technology, execution or desk risk, I'd be glad to walk you through any of these systems and hear your thoughts.</p>
-        <p>Reply to whoever sent you this link and we'll arrange a time.</p>
+        <h2 style="margin-top:.6rem">Arrange a walkthrough</h2>
+        <p>This overview is shared with practitioners and partners in trading technology, execution and risk management. I would welcome the opportunity to take you through any of these systems in a live demonstration and to hear your perspective.</p>
+        <p>To arrange a conversation, please contact the person who shared this page with you.</p>
       </div>
       <ul class="topics">
         <li><span>Connecting to exchanges over FIX</span><span>FIX</span></li>
@@ -432,7 +433,7 @@ dialog.lb .lb-cap{color:#EDF2F9;font-family:var(--f-mono);font-size:.75rem;margi
 <footer>
   <div class="wrap">
     <div class="row"><span>NEXUS · trading &amp; risk software</span><span>2026</span></div>
-    <p>For information only. Screens show simulated venues, paper accounts or sample data, and no figure shown is a trading result. Strategy details are deliberately left out or blurred. Nothing on this page is investment advice or an offer of any service.</p>
+    <p>For information only. Screens show simulated venues or sample data, and no figure shown is a trading result. Proprietary trading logic is not described. Nothing on this page is investment advice or an offer of any service.</p>
   </div>
 </footer>
 
@@ -451,8 +452,8 @@ const G = {
     ['ramp-fills',2000,1250,'Fills','Every fill imported from broker statements, with filters and CSV export.'],
     ['ramp-closed',2000,486,'Closed trades','Closed trades matched first-in, first-out for futures and by ticket for MT5.'],
     ['ramp-funds',2000,625,'Funds','Deposits, withdrawals and charges, reconciled against each broker statement.']]},
-  fix: { bar:'Nexus FIX Desk', note:'Simulated venue · strategy figures blurred', shots:[
-    ['fix-desk',2000,694,'Trading desk','Desk-wide positions and one window per contract with live bid, ask and mid.'],
+  fix: { bar:'Nexus FIX Desk', note:'Simulated venue', shots:[
+    ['fix-desk',2000,1250,'Trading desk','Desk-wide positions, one window per contract with live prices, statistics and Algo switch, and the Analysis window below.'],
     ['fix-exchanges',2000,500,'Venues & contracts','Venue connections and each contract’s tick size, tick value and multiplier.'],
     ['fix-settings',2000,472,'Desk settings','Refresh rates, master switches, data guards and desk loss limits.']]},
   mt5: { bar:'Nexus MT5 Desk', note:'Simulated broker', shots:[
@@ -461,9 +462,17 @@ const G = {
     ['mt5-fills',2000,389,'Fill journal','Every fill, read back from MT5’s own deal history.'],
     ['mt5-accounts',2000,389,'Accounts','Equity, margin and leverage on each connected account.'],
     ['mt5-settings',2000,694,'Settings','How clicks behave, screen lock, slippage protection and stale-quote limits.']]},
-  spread: { bar:'Nexus Spread Desk', note:'Live prices · paper account · strategy panels blurred', shots:[
-    ['spread-dashboard',2000,840,'Dashboard','Live spot and perpetual prices, position sizing and margin details.'],
-    ['spread-exchanges',2000,785,'Exchanges','Connect crypto exchange accounts, with test mode on by default.']]}
+  algo: { bar:'Nexus Spread Desk', note:'Simulated exchange', shots:[
+    ['algo-desk',2000,1250,'Algo on the desk','The whole screen, tidied: spread ladders, the Algo box with its signal and open position, and the live z-score and spread charts.'],
+    ['algo-monitor',2000,625,'Trading monitor','Every open position across the desk, tagged Algo or manual, with both legs, margin and P&L.'],
+    ['algo-analysis',2000,1250,'Analysis','The trade journal behind the Analysis tab: each closed trade with its fills, costs and result.']]},
+  spread: { bar:'Nexus Spread Desk', note:'Simulated exchange', shots:[
+    ['spread-desk',2000,1250,'Trading desk','Two spread ladders, a live chart and the Algo box on one screen.'],
+    ['spread-ladder',780,1896,'Spread ladder','Click-to-trade ladder with depth, both legs priced underneath and the open position.'],
+    ['spread-algo',668,1788,'Algo box','The Algo’s signal, the open position with its targets, statistics, margin, filters and a backtest.'],
+    ['spread-chart',1320,1040,'Charts','Z-score and spread candles with the mean, entry bands and volume profile.'],
+    ['spread-analysis',2000,1146,'Analysis','The trade journal: every closed trade, tagged Algo or manual, with fills, costs and P&L.'],
+    ['spread-positions',2000,210,'Positions','Open positions with both legs, tickets, margin and P&L, checked against the exchange.']]}
 };
 const lb=document.getElementById('lb'), lbImg=document.getElementById('lb-img'), lbCap=document.getElementById('lb-cap');
 function openLb(src,cap){lbImg.src=src;lbImg.alt=cap;lbCap.textContent=cap;try{lb.showModal()}catch(e){lb.setAttribute('open','')}}
